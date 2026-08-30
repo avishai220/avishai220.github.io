@@ -308,9 +308,51 @@ footer::before{
 }
 
 @media (max-width:640px){
-  .nav-links{gap:14px;font-size:14px}
-  .suite-head{flex-wrap:wrap;gap:10px;font-size:16px}
-  section{padding:48px 0}
+  .wrap{padding:0 18px}
+
+  /* תפריט: גלילה אופקית במקום שבירה לשורות */
+  .nav-in{gap:12px}
+  .nav-links{
+    gap:16px;font-size:14px;
+    overflow-x:auto;white-space:nowrap;
+    scrollbar-width:none;
+  }
+  .nav-links::-webkit-scrollbar{display:none}
+  .brand{font-size:15px;flex-shrink:0}
+
+  .hero{padding:48px 0 44px}
+  h1{font-size:30px}
+  .lede{font-size:16px}
+
+  /* כפתורים: רוחב מלא, אחד מתחת לשני אבל מסודר */
+  .cta-row{gap:10px;margin-top:26px}
+  .btn{
+    padding:14px 20px;font-size:16px;
+    width:100%;justify-content:center;
+  }
+  .cta-sm .btn{padding:12px 18px;font-size:15px}
+
+  /* מספרים: שתי עמודות במקום טור */
+  .stats{grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
+  .stat{padding:14px 16px}
+  .stat b{font-size:24px}
+  .stat small{font-size:12.5px}
+
+  section{padding:44px 0}
+  .sec-head h2{font-size:23px}
+  .sec-sub{font-size:15px;margin-bottom:22px}
+
+  /* כרטיסי הטסטים */
+  .suite-head{flex-wrap:wrap;gap:8px;padding:16px 18px;font-size:15.5px}
+  .suite-title{flex:1 1 100%;order:3}
+  .suite-body{padding:4px 18px 18px}
+  .steps{font-size:14px;gap:9px}
+
+  h3.mini{font-size:16.5px;margin:34px 0 12px}
+  .hl{padding:18px}
+  .tool{padding:18px 12px}
+  .about-grid p{font-size:15px}
+  .quote{font-size:16px;padding:2px 14px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
